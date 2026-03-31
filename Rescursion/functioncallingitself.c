@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int factorial(int a){
+    if(a==1 || a==0) return 1;
+    return a*factorial(a-1);
+}
+
+int main (){
+    int n;
+    printf("Enter the value of n : ");
+    scanf("%d", &n);
+    int x = factorial(n);
+    printf("%d", x);
+    return 0;
+}
